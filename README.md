@@ -18,7 +18,7 @@ Windows 64bit向けです。<br>
 <br>
 **謝辞**<br>
 本ツールの開発にあたり、以下のツールを参考にさせていただきました。<br>
-<a href="[https://github.com/Y-PADmin/BPSRPadConfig/releases/latest](https://github.com/kokoukohiro/BPSRControllerHelper)" target="_blank" rel="noopener noreferrer">BPSRControllerHelper</a><br>
+<a href="https://github.com/kokoukohiro/BPSRControllerHelper" target="_blank" rel="noopener noreferrer">BPSRControllerHelper</a><br>
 先駆者の方に感謝いたします。<br>
 本ツールはゲームのアップデートに伴う設定ファイルの仕様変更に対応するため、<br>
 Go言語で独自に実装したWindows向け単体アプリケーションです。参考元の開発者とは関係ありません。
